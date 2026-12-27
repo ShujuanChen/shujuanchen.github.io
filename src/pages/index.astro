@@ -1,0 +1,20 @@
+---
+import { getEntry, render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { PAGES } from "../config";
+
+const bioEntry = await getEntry("bio", "bio");
+if (!bioEntry) throw new Error("Home page content is missing: src/content/bio.md");
+const { Content: BioContent } = await render(bioEntry);
+---
+
+<BaseLayout title={PAGES.home.title}>
+    <div class="container-narrow">
+        <header class="page-header">
+            <h1 class="page-title">{PAGES.home.title}</h1>
+        </header>
+        <div class="prose">
+            <BioContent />
+        </div>
+    </div>
+</BaseLayout>
