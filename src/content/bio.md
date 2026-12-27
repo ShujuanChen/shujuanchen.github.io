@@ -1,6 +1,6 @@
 ---
 name: "Shujuan Chen"
-avatar: ""
+avatar: "shujuanchen.jpg"
 shortBio: "Population health researcher studying how cities, neighbourhoods and transport shape health."
 institution: "University of Cambridge"
 ---

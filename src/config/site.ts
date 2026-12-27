@@ -5,7 +5,7 @@ export const SITE: SiteConfig = {
     author: "Shujuan Chen",
     desc: "Shujuan Chen, PhD candidate at the University of Cambridge, studies how cities, neighbourhoods and transport shape health.",
     title: "Shujuan Chen",
-    ogImage: "",
+    ogImage: "/shujuanchen.jpg",
     postPerPage: 5,
     favicon: "/favicon.svg",
     lang: "en",
