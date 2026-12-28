@@ -13,4 +13,4 @@ I combine causal inference and machine learning, including targeted maximum like
 
 The aim is reproducible evidence that helps make cities fairer, healthier and more sustainable.
 
-Before my PhD, I worked in public health research in Shenzhen, China. My [publications](/publications) and [CV](/cv) give the detail.
+Before my PhD, I worked in public health research in Shenzhen, China.

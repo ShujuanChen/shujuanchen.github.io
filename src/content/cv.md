@@ -23,7 +23,3 @@ education:
 - Member, Cambridge Centre for Data-Driven Discovery (C2D3), University of Cambridge
 - CHAI PhD Scholar, Causality in Healthcare AI Hub (EPSRC)
 - ONS Accredited Researcher
-
-## Publications
-
-See the [publications page](/publications).
