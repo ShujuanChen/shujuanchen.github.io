@@ -2,6 +2,7 @@
 title: "Quantification of microplastics by count, size and morphology in beverage containers using Nile Red and ImageJ"
 author: "Shujuan Chen, Yue Li, Christopher Mawhorter, Saamon Legoski"
 date: "2020-12-08"
+image: "/images/covers/microplastics-jwh-2020.webp"
 status: "published"
 journal: "Journal of Water and Health, 19(1), 79-88"
 external_url: "https://doi.org/10.2166/wh.2020.171"

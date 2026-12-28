@@ -7,18 +7,10 @@ institution: "University of Cambridge"
 
 I am a PhD candidate at the University of Cambridge, based at the Martin Centre for Architectural and Urban Studies in the Department of Architecture and supervised by [Prof. Ying Jin](https://www.arct.cam.ac.uk/people/ying-jin).
 
-My research is in population health. I study how the places where people live, including urban form, neighbourhood conditions, the environment and transport, relate to health and mortality, with a focus on dementia and mental health. I am especially interested in how these relationships differ between groups of people and places, and in what that means for building healthier and fairer cities.
+My research brings together health inequalities, data science and sustainability. I study how urban environments shape health, especially mental health and dementia, and health behaviours such as active travel. A central question in my work is who benefits most, and where, since the same environment can affect people very differently.
 
-I work with large national datasets, including mortality records linked to the census in England and cohort studies such as UK Biobank, and I use causal inference, causal machine learning and survival analysis. I also study how selective participation in volunteer cohorts biases health estimates, and how to correct for it.
+I combine causal inference and machine learning, including targeted maximum likelihood estimation with Super Learner, Bayesian causal forests and deep survival models, to estimate how these effects vary across population groups and neighbourhoods. I work with large, secure UK datasets, including national mortality records linked to the census and cohort studies such as UK Biobank, together with geospatial measures of the built and natural environment, such as public transport, green space and accessibility. I also study how selective participation in volunteer cohorts biases health estimates, and how to correct for it.
 
-Before my PhD, I worked in public health research in Shenzhen, China.
+The aim is reproducible evidence that helps make cities fairer, healthier and more sustainable.
 
-## Education
-
-- PhD, University of Cambridge, 2022 to present
-- MS in Biostatistics, Harvard T.H. Chan School of Public Health, 2020
-- BS in Environmental and Sustainability Sciences, Cornell University, 2018
-
-## Affiliations
-
-Member of Cambridge Public Health and of the Cambridge Centre for Data-Driven Discovery (C2D3) · CHAI PhD Scholar (EPSRC Causality in Healthcare AI Hub) · ONS Accredited Researcher
+Before my PhD, I worked in public health research in Shenzhen, China. My [publications](/publications) and [CV](/cv) give the detail.

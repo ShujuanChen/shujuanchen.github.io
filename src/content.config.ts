@@ -27,7 +27,31 @@ const bio = defineCollection({
     }),
 });
 
+const cv = defineCollection({
+    loader: glob({ pattern: "cv.md", base: "./src/content" }),
+    schema: z.object({
+        name: z.string(),
+        title: z.string(),
+        experience: z.array(z.object({
+            role: z.string(),
+            institution: z.string(),
+            period: z.string(),
+            description: z.string(),
+            logo: z.string().optional(),
+        })).optional(),
+        education: z.array(z.object({
+            degree: z.string(),
+            institution: z.string(),
+            period: z.string(),
+            thesis: z.string().optional(),
+            description: z.string().optional(),
+            logo: z.string().optional(),
+        })).optional(),
+    }),
+});
+
 export const collections = {
     'publications': publications,
     'bio': bio,
+    'cv': cv,
 };

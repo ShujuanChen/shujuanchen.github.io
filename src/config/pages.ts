@@ -11,4 +11,9 @@ export const PAGES: PagesConfig = {
         subtitle: "Papers on population health, transport and urban data science.",
         isActive: true,
     },
+    cv: {
+        title: "Curriculum Vitae",
+        subtitle: "Education and affiliations. Print this page or save it as a PDF.",
+        isActive: true,
+    },
 };
