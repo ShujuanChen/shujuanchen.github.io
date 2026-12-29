@@ -13,7 +13,7 @@ export const PAGES: PagesConfig = {
     },
     projects: {
         title: "Code & Demos",
-        subtitle: "Code and tutorials from my studies, runnable on synthetic data.",
+        subtitle: "Code, tutorials and demos.",
         isActive: true,
     },
     cv: {
