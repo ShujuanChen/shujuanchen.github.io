@@ -26,4 +26,3 @@ education:
 - Member, Cambridge Public Health, University of Cambridge
 - Member, Cambridge Centre for Data-Driven Discovery (C2D3), University of Cambridge
 - CHAI PhD Scholar, Causality in Healthcare AI Hub (EPSRC)
-- Researcher listed by ai@cam, University of Cambridge
