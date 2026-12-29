@@ -11,19 +11,17 @@ export interface Photo {
 export interface Trip {
     id: string;
     place: string;
-    when: string;
     photos: Photo[];
 }
 
 export const TRIPS: Trip[] = [
     {
-        "id": "lisbon-porto-2026",
+        "id": "lisbon-porto",
         "place": "Lisbon and Porto",
-        "when": "December 2026",
         "photos": [
             {
-                "src": "/images/photography/lisbon-porto-2026/01.webp",
-                "thumb": "/images/photography/lisbon-porto-2026/01-sm.webp",
+                "src": "/images/photography/lisbon-porto/01.webp",
+                "thumb": "/images/photography/lisbon-porto/01-sm.webp",
                 "w": 1800,
                 "h": 1350,
                 "tw": 760,
@@ -31,8 +29,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Azenhas do Mar, a white village on a cliff above the Atlantic"
             },
             {
-                "src": "/images/photography/lisbon-porto-2026/02.webp",
-                "thumb": "/images/photography/lisbon-porto-2026/02-sm.webp",
+                "src": "/images/photography/lisbon-porto/02.webp",
+                "thumb": "/images/photography/lisbon-porto/02-sm.webp",
                 "w": 1350,
                 "h": 1800,
                 "tw": 570,
@@ -40,8 +38,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Tram tracks leading up a Lisbon street towards the cathedral at dusk"
             },
             {
-                "src": "/images/photography/lisbon-porto-2026/03.webp",
-                "thumb": "/images/photography/lisbon-porto-2026/03-sm.webp",
+                "src": "/images/photography/lisbon-porto/03.webp",
+                "thumb": "/images/photography/lisbon-porto/03-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -49,8 +47,8 @@ export const TRIPS: Trip[] = [
                 "alt": "The Ribeira riverfront in Porto, with the Clérigos Tower above"
             },
             {
-                "src": "/images/photography/lisbon-porto-2026/04.webp",
-                "thumb": "/images/photography/lisbon-porto-2026/04-sm.webp",
+                "src": "/images/photography/lisbon-porto/04.webp",
+                "thumb": "/images/photography/lisbon-porto/04-sm.webp",
                 "w": 1800,
                 "h": 1350,
                 "tw": 760,
@@ -58,8 +56,8 @@ export const TRIPS: Trip[] = [
                 "alt": "The sun setting over the Atlantic"
             },
             {
-                "src": "/images/photography/lisbon-porto-2026/05.webp",
-                "thumb": "/images/photography/lisbon-porto-2026/05-sm.webp",
+                "src": "/images/photography/lisbon-porto/05.webp",
+                "thumb": "/images/photography/lisbon-porto/05-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -67,8 +65,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Blue and white azulejo tiles on a church façade in Porto"
             },
             {
-                "src": "/images/photography/lisbon-porto-2026/06.webp",
-                "thumb": "/images/photography/lisbon-porto-2026/06-sm.webp",
+                "src": "/images/photography/lisbon-porto/06.webp",
+                "thumb": "/images/photography/lisbon-porto/06-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -76,8 +74,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A wave breaking on a sandy beach, seen from above"
             },
             {
-                "src": "/images/photography/lisbon-porto-2026/07.webp",
-                "thumb": "/images/photography/lisbon-porto-2026/07-sm.webp",
+                "src": "/images/photography/lisbon-porto/07.webp",
+                "thumb": "/images/photography/lisbon-porto/07-sm.webp",
                 "w": 1800,
                 "h": 1350,
                 "tw": 760,
@@ -87,13 +85,12 @@ export const TRIPS: Trip[] = [
         ]
     },
     {
-        "id": "oxford-2026",
+        "id": "oxford",
         "place": "Oxford",
-        "when": "October 2026",
         "photos": [
             {
-                "src": "/images/photography/oxford-2026/01.webp",
-                "thumb": "/images/photography/oxford-2026/01-sm.webp",
+                "src": "/images/photography/oxford/01.webp",
+                "thumb": "/images/photography/oxford/01-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -101,8 +98,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Tom Tower above Tom Quad, Christ Church"
             },
             {
-                "src": "/images/photography/oxford-2026/02.webp",
-                "thumb": "/images/photography/oxford-2026/02-sm.webp",
+                "src": "/images/photography/oxford/02.webp",
+                "thumb": "/images/photography/oxford/02-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -110,8 +107,8 @@ export const TRIPS: Trip[] = [
                 "alt": "The Radcliffe Camera"
             },
             {
-                "src": "/images/photography/oxford-2026/03.webp",
-                "thumb": "/images/photography/oxford-2026/03-sm.webp",
+                "src": "/images/photography/oxford/03.webp",
+                "thumb": "/images/photography/oxford/03-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -119,8 +116,8 @@ export const TRIPS: Trip[] = [
                 "alt": "The dining hall of Christ Church"
             },
             {
-                "src": "/images/photography/oxford-2026/04.webp",
-                "thumb": "/images/photography/oxford-2026/04-sm.webp",
+                "src": "/images/photography/oxford/04.webp",
+                "thumb": "/images/photography/oxford/04-sm.webp",
                 "w": 1200,
                 "h": 1800,
                 "tw": 507,
@@ -128,8 +125,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Tom Quad, Christ Church, under a blue sky"
             },
             {
-                "src": "/images/photography/oxford-2026/05.webp",
-                "thumb": "/images/photography/oxford-2026/05-sm.webp",
+                "src": "/images/photography/oxford/05.webp",
+                "thumb": "/images/photography/oxford/05-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -137,8 +134,8 @@ export const TRIPS: Trip[] = [
                 "alt": "An Oxford lane at dusk"
             },
             {
-                "src": "/images/photography/oxford-2026/06.webp",
-                "thumb": "/images/photography/oxford-2026/06-sm.webp",
+                "src": "/images/photography/oxford/06.webp",
+                "thumb": "/images/photography/oxford/06-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -148,13 +145,12 @@ export const TRIPS: Trip[] = [
         ]
     },
     {
-        "id": "cambridge-2026",
+        "id": "cambridge",
         "place": "Cambridge",
-        "when": "Summer 2026",
         "photos": [
             {
-                "src": "/images/photography/cambridge-2026/01.webp",
-                "thumb": "/images/photography/cambridge-2026/01-sm.webp",
+                "src": "/images/photography/cambridge/01.webp",
+                "thumb": "/images/photography/cambridge/01-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -162,8 +158,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Ducklings on a rock in a lily pond"
             },
             {
-                "src": "/images/photography/cambridge-2026/02.webp",
-                "thumb": "/images/photography/cambridge-2026/02-sm.webp",
+                "src": "/images/photography/cambridge/02.webp",
+                "thumb": "/images/photography/cambridge/02-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -171,8 +167,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A yellow water lily among lily pads"
             },
             {
-                "src": "/images/photography/cambridge-2026/03.webp",
-                "thumb": "/images/photography/cambridge-2026/03-sm.webp",
+                "src": "/images/photography/cambridge/03.webp",
+                "thumb": "/images/photography/cambridge/03-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -180,8 +176,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A lily pond surrounded by greenery"
             },
             {
-                "src": "/images/photography/cambridge-2026/04.webp",
-                "thumb": "/images/photography/cambridge-2026/04-sm.webp",
+                "src": "/images/photography/cambridge/04.webp",
+                "thumb": "/images/photography/cambridge/04-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -189,8 +185,8 @@ export const TRIPS: Trip[] = [
                 "alt": "White water lilies"
             },
             {
-                "src": "/images/photography/cambridge-2026/05.webp",
-                "thumb": "/images/photography/cambridge-2026/05-sm.webp",
+                "src": "/images/photography/cambridge/05.webp",
+                "thumb": "/images/photography/cambridge/05-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -200,13 +196,12 @@ export const TRIPS: Trip[] = [
         ]
     },
     {
-        "id": "seville-2026",
+        "id": "seville",
         "place": "Seville",
-        "when": "June 2026",
         "photos": [
             {
-                "src": "/images/photography/seville-2026/01.webp",
-                "thumb": "/images/photography/seville-2026/01-sm.webp",
+                "src": "/images/photography/seville/01.webp",
+                "thumb": "/images/photography/seville/01-sm.webp",
                 "w": 1800,
                 "h": 1350,
                 "tw": 760,
@@ -214,8 +209,8 @@ export const TRIPS: Trip[] = [
                 "alt": "The Setas de Sevilla lit pink at dusk"
             },
             {
-                "src": "/images/photography/seville-2026/02.webp",
-                "thumb": "/images/photography/seville-2026/02-sm.webp",
+                "src": "/images/photography/seville/02.webp",
+                "thumb": "/images/photography/seville/02-sm.webp",
                 "w": 1800,
                 "h": 1350,
                 "tw": 760,
@@ -223,8 +218,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Vaulted arches reflected in the water of the Baths of Doña María de Padilla"
             },
             {
-                "src": "/images/photography/seville-2026/03.webp",
-                "thumb": "/images/photography/seville-2026/03-sm.webp",
+                "src": "/images/photography/seville/03.webp",
+                "thumb": "/images/photography/seville/03-sm.webp",
                 "w": 1350,
                 "h": 1800,
                 "tw": 570,
@@ -232,8 +227,8 @@ export const TRIPS: Trip[] = [
                 "alt": "The gilded dome of the Hall of the Ambassadors, Real Alcázar"
             },
             {
-                "src": "/images/photography/seville-2026/04.webp",
-                "thumb": "/images/photography/seville-2026/04-sm.webp",
+                "src": "/images/photography/seville/04.webp",
+                "thumb": "/images/photography/seville/04-sm.webp",
                 "w": 1350,
                 "h": 1800,
                 "tw": 570,
@@ -241,8 +236,8 @@ export const TRIPS: Trip[] = [
                 "alt": "The Courtyard of the Maidens, Real Alcázar"
             },
             {
-                "src": "/images/photography/seville-2026/05.webp",
-                "thumb": "/images/photography/seville-2026/05-sm.webp",
+                "src": "/images/photography/seville/05.webp",
+                "thumb": "/images/photography/seville/05-sm.webp",
                 "w": 1350,
                 "h": 1800,
                 "tw": 570,
@@ -250,8 +245,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Arched galleries in ochre and white around a courtyard"
             },
             {
-                "src": "/images/photography/seville-2026/06.webp",
-                "thumb": "/images/photography/seville-2026/06-sm.webp",
+                "src": "/images/photography/seville/06.webp",
+                "thumb": "/images/photography/seville/06-sm.webp",
                 "w": 1800,
                 "h": 1350,
                 "tw": 760,
@@ -259,8 +254,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Patterned azulejo tiles in blue, green and yellow"
             },
             {
-                "src": "/images/photography/seville-2026/07.webp",
-                "thumb": "/images/photography/seville-2026/07-sm.webp",
+                "src": "/images/photography/seville/07.webp",
+                "thumb": "/images/photography/seville/07-sm.webp",
                 "w": 1800,
                 "h": 1350,
                 "tw": 760,
@@ -270,13 +265,12 @@ export const TRIPS: Trip[] = [
         ]
     },
     {
-        "id": "catalonia-norway-2024",
+        "id": "catalonia-norway",
         "place": "Catalonia and Northern Norway",
-        "when": "March 2024",
         "photos": [
             {
-                "src": "/images/photography/catalonia-norway-2024/01.webp",
-                "thumb": "/images/photography/catalonia-norway-2024/01-sm.webp",
+                "src": "/images/photography/catalonia-norway/01.webp",
+                "thumb": "/images/photography/catalonia-norway/01-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -284,8 +278,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Mountains glowing red at sunset above a fjord"
             },
             {
-                "src": "/images/photography/catalonia-norway-2024/02.webp",
-                "thumb": "/images/photography/catalonia-norway-2024/02-sm.webp",
+                "src": "/images/photography/catalonia-norway/02.webp",
+                "thumb": "/images/photography/catalonia-norway/02-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -293,8 +287,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Colourful houses along the Onyar river in Girona"
             },
             {
-                "src": "/images/photography/catalonia-norway-2024/03.webp",
-                "thumb": "/images/photography/catalonia-norway-2024/03-sm.webp",
+                "src": "/images/photography/catalonia-norway/03.webp",
+                "thumb": "/images/photography/catalonia-norway/03-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -302,8 +296,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A cormorant on a channel marker, with snow-capped mountains behind"
             },
             {
-                "src": "/images/photography/catalonia-norway-2024/04.webp",
-                "thumb": "/images/photography/catalonia-norway-2024/04-sm.webp",
+                "src": "/images/photography/catalonia-norway/04.webp",
+                "thumb": "/images/photography/catalonia-norway/04-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -311,8 +305,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A rocky cove with turquoise water on the Costa Brava"
             },
             {
-                "src": "/images/photography/catalonia-norway-2024/05.webp",
-                "thumb": "/images/photography/catalonia-norway-2024/05-sm.webp",
+                "src": "/images/photography/catalonia-norway/05.webp",
+                "thumb": "/images/photography/catalonia-norway/05-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -320,8 +314,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Cabins at the water’s edge below snowy peaks"
             },
             {
-                "src": "/images/photography/catalonia-norway-2024/06.webp",
-                "thumb": "/images/photography/catalonia-norway-2024/06-sm.webp",
+                "src": "/images/photography/catalonia-norway/06.webp",
+                "thumb": "/images/photography/catalonia-norway/06-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -329,8 +323,8 @@ export const TRIPS: Trip[] = [
                 "alt": "The walled old town of Tossa de Mar above its beach"
             },
             {
-                "src": "/images/photography/catalonia-norway-2024/07.webp",
-                "thumb": "/images/photography/catalonia-norway-2024/07-sm.webp",
+                "src": "/images/photography/catalonia-norway/07.webp",
+                "thumb": "/images/photography/catalonia-norway/07-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -338,8 +332,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Tromsø at night, seen from the mountain above the city"
             },
             {
-                "src": "/images/photography/catalonia-norway-2024/08.webp",
-                "thumb": "/images/photography/catalonia-norway-2024/08-sm.webp",
+                "src": "/images/photography/catalonia-norway/08.webp",
+                "thumb": "/images/photography/catalonia-norway/08-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -349,13 +343,12 @@ export const TRIPS: Trip[] = [
         ]
     },
     {
-        "id": "chongqing-xinjiang-2023",
+        "id": "chongqing-xinjiang",
         "place": "Chongqing and northern Xinjiang",
-        "when": "July 2023",
         "photos": [
             {
-                "src": "/images/photography/chongqing-xinjiang-2023/01.webp",
-                "thumb": "/images/photography/chongqing-xinjiang-2023/01-sm.webp",
+                "src": "/images/photography/chongqing-xinjiang/01.webp",
+                "thumb": "/images/photography/chongqing-xinjiang/01-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -363,8 +356,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Kanas Lake winding between forested mountains"
             },
             {
-                "src": "/images/photography/chongqing-xinjiang-2023/02.webp",
-                "thumb": "/images/photography/chongqing-xinjiang-2023/02-sm.webp",
+                "src": "/images/photography/chongqing-xinjiang/02.webp",
+                "thumb": "/images/photography/chongqing-xinjiang/02-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -372,8 +365,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Hongyadong and a bridge over the river at dusk, Chongqing"
             },
             {
-                "src": "/images/photography/chongqing-xinjiang-2023/03.webp",
-                "thumb": "/images/photography/chongqing-xinjiang-2023/03-sm.webp",
+                "src": "/images/photography/chongqing-xinjiang/03.webp",
+                "thumb": "/images/photography/chongqing-xinjiang/03-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -381,8 +374,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Forest and sky mirrored in a still lake"
             },
             {
-                "src": "/images/photography/chongqing-xinjiang-2023/04.webp",
-                "thumb": "/images/photography/chongqing-xinjiang-2023/04-sm.webp",
+                "src": "/images/photography/chongqing-xinjiang/04.webp",
+                "thumb": "/images/photography/chongqing-xinjiang/04-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -390,8 +383,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A village of wooden houses in a forested valley"
             },
             {
-                "src": "/images/photography/chongqing-xinjiang-2023/05.webp",
-                "thumb": "/images/photography/chongqing-xinjiang-2023/05-sm.webp",
+                "src": "/images/photography/chongqing-xinjiang/05.webp",
+                "thumb": "/images/photography/chongqing-xinjiang/05-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -399,8 +392,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A clear river running past spruce trees"
             },
             {
-                "src": "/images/photography/chongqing-xinjiang-2023/06.webp",
-                "thumb": "/images/photography/chongqing-xinjiang-2023/06-sm.webp",
+                "src": "/images/photography/chongqing-xinjiang/06.webp",
+                "thumb": "/images/photography/chongqing-xinjiang/06-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -408,8 +401,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Stone cairns on a mountainside above the clouds"
             },
             {
-                "src": "/images/photography/chongqing-xinjiang-2023/07.webp",
-                "thumb": "/images/photography/chongqing-xinjiang-2023/07-sm.webp",
+                "src": "/images/photography/chongqing-xinjiang/07.webp",
+                "thumb": "/images/photography/chongqing-xinjiang/07-sm.webp",
                 "w": 1800,
                 "h": 1200,
                 "tw": 760,
@@ -419,13 +412,12 @@ export const TRIPS: Trip[] = [
         ]
     },
     {
-        "id": "xinjiang-2022",
+        "id": "xinjiang",
         "place": "Xinjiang",
-        "when": "June 2022",
         "photos": [
             {
-                "src": "/images/photography/xinjiang-2022/01.webp",
-                "thumb": "/images/photography/xinjiang-2022/01-sm.webp",
+                "src": "/images/photography/xinjiang/01.webp",
+                "thumb": "/images/photography/xinjiang/01-sm.webp",
                 "w": 1800,
                 "h": 1012,
                 "tw": 760,
@@ -433,8 +425,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A river winding through a green valley lined with spruce"
             },
             {
-                "src": "/images/photography/xinjiang-2022/02.webp",
-                "thumb": "/images/photography/xinjiang-2022/02-sm.webp",
+                "src": "/images/photography/xinjiang/02.webp",
+                "thumb": "/images/photography/xinjiang/02-sm.webp",
                 "w": 1800,
                 "h": 1012,
                 "tw": 760,
@@ -442,8 +434,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A mountain lake under a blue sky, seen from above"
             },
             {
-                "src": "/images/photography/xinjiang-2022/03.webp",
-                "thumb": "/images/photography/xinjiang-2022/03-sm.webp",
+                "src": "/images/photography/xinjiang/03.webp",
+                "thumb": "/images/photography/xinjiang/03-sm.webp",
                 "w": 1800,
                 "h": 1012,
                 "tw": 760,
@@ -451,8 +443,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A flock of sheep on green grassland, seen from above"
             },
             {
-                "src": "/images/photography/xinjiang-2022/04.webp",
-                "thumb": "/images/photography/xinjiang-2022/04-sm.webp",
+                "src": "/images/photography/xinjiang/04.webp",
+                "thumb": "/images/photography/xinjiang/04-sm.webp",
                 "w": 1800,
                 "h": 1012,
                 "tw": 760,
@@ -460,8 +452,8 @@ export const TRIPS: Trip[] = [
                 "alt": "Wind-sculpted sand dunes, seen from above"
             },
             {
-                "src": "/images/photography/xinjiang-2022/05.webp",
-                "thumb": "/images/photography/xinjiang-2022/05-sm.webp",
+                "src": "/images/photography/xinjiang/05.webp",
+                "thumb": "/images/photography/xinjiang/05-sm.webp",
                 "w": 1800,
                 "h": 1012,
                 "tw": 760,
@@ -469,8 +461,8 @@ export const TRIPS: Trip[] = [
                 "alt": "A river canyon cutting through grassland"
             },
             {
-                "src": "/images/photography/xinjiang-2022/06.webp",
-                "thumb": "/images/photography/xinjiang-2022/06-sm.webp",
+                "src": "/images/photography/xinjiang/06.webp",
+                "thumb": "/images/photography/xinjiang/06-sm.webp",
                 "w": 1800,
                 "h": 1350,
                 "tw": 760,
@@ -478,8 +470,8 @@ export const TRIPS: Trip[] = [
                 "alt": "The crest of a sand dune"
             },
             {
-                "src": "/images/photography/xinjiang-2022/07.webp",
-                "thumb": "/images/photography/xinjiang-2022/07-sm.webp",
+                "src": "/images/photography/xinjiang/07.webp",
+                "thumb": "/images/photography/xinjiang/07-sm.webp",
                 "w": 1800,
                 "h": 1350,
                 "tw": 760,

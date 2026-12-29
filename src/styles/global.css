@@ -781,11 +781,6 @@ a:hover,
     font-weight: 700;
 }
 
-.trip-when {
-    opacity: 0.7;
-    white-space: nowrap;
-}
-
 .photo-viewer {
     width: 100vw;
     height: 100vh;

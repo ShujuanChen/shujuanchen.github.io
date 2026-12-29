@@ -10,9 +10,8 @@ import { TRIPS } from "../../data/photography";
             <figure class="trip">
                 <figcaption class="trip-caption">
                     <span class="trip-place">{trip.place}</span>
-                    <span class="trip-when">{trip.when}</span>
                 </figcaption>
-                <div class="trip-stage" data-seed={trip.id} data-place={trip.place} data-when={trip.when}>
+                <div class="trip-stage" data-seed={trip.id} data-place={trip.place}>
                     {trip.photos.map((photo, i) => (
                         <button type="button" class="leaf" data-full={photo.src} data-w={photo.w} data-h={photo.h} style={`--z:${trip.photos.length - i}`} aria-label={`View larger: ${photo.alt}`}>
                             <img src={photo.thumb} alt={photo.alt} width={photo.tw} height={photo.th} loading="lazy" decoding="async" draggable="false" />
@@ -144,7 +143,7 @@ import { TRIPS } from "../../data/photography";
         const stage = leaf.closest<HTMLElement>(".trip-stage");
         viewerImg.src = leaf.dataset.full || "";
         viewerImg.alt = leaf.querySelector("img")?.alt || "";
-        viewerCaption.textContent = `${stage?.dataset.place} · ${stage?.dataset.when} · ${index + 1} of ${current.length}`;
+        viewerCaption.textContent = `${stage?.dataset.place} · ${index + 1} of ${current.length}`;
     }
 
     stages.forEach((stage) => {
