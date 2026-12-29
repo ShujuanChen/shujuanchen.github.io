@@ -6,6 +6,7 @@ import { PAGES } from "../config";
 const bioEntry = await getEntry("bio", "bio");
 if (!bioEntry) throw new Error("Home page content is missing: src/content/bio.md");
 const { Content: BioContent } = await render(bioEntry);
+const keywords = bioEntry.data.keywords ?? [];
 ---
 
 <BaseLayout title={PAGES.home.title}>
@@ -16,5 +17,13 @@ const { Content: BioContent } = await render(bioEntry);
         <div class="prose">
             <BioContent />
         </div>
+        {keywords.length > 0 && (
+            <section class="section mt-8" aria-labelledby="interests-title">
+                <h2 id="interests-title" class="section-title border-b border-border pb-2">Research interests</h2>
+                <ul class="keyword-list">
+                    {keywords.map((k) => <li class="keyword">{k}</li>)}
+                </ul>
+            </section>
+        )}
     </div>
 </BaseLayout>

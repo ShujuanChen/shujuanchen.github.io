@@ -3,6 +3,15 @@ name: "Shujuan Chen"
 avatar: "shujuanchen.jpg"
 shortBio: "Population health researcher studying how cities, neighbourhoods and transport shape health."
 institution: "University of Cambridge"
+keywords:
+  - "Causal inference"
+  - "Public health"
+  - "Travel behaviour"
+  - "Mental health"
+  - "Health inequalities"
+  - "Data fusion"
+  - "Machine learning"
+  - "Urban health"
 ---
 
 I am a PhD candidate at the University of Cambridge, based at the Martin Centre for Architectural and Urban Studies in the Department of Architecture and supervised by [Prof. Ying Jin](https://www.arct.cam.ac.uk/people/ying-jin).

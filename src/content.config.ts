@@ -24,6 +24,7 @@ const bio = defineCollection({
         avatar: z.string(),
         shortBio: z.string().optional(),
         institution: z.string().optional(),
+        keywords: z.array(z.string()).optional(),
     }),
 });
 
