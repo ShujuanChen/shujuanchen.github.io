@@ -7,4 +7,4 @@ image: "/images/covers/proj-selective-data.webp"
 ---
 The study trains the same deep survival model on selective cohort data and on nationally representative data, deploys both to the same target population, and compares their predictions with observed mortality, overall and across population groups. A third model is trained on the cohort data reweighted to the target population.
 
-**Links:** [GitHub](https://github.com/ShujuanChen/bias_unfairness_mortality_prediction) · [Tutorials](https://shujuanchen.github.io/bias_unfairness_mortality_prediction/)
+**Links:** [GitHub](https://github.com/ShujuanChen/bias_unfairness_mortality_prediction) · [Tutorials](https://shujuanchen.com/bias_unfairness_mortality_prediction/)

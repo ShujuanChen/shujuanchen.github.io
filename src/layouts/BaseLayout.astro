@@ -34,8 +34,7 @@ const {
     description = SITE.desc, 
     ogImage = SITE.ogImage,
     ogType = "website",
-    // noindex until the site is reviewed and the custom domain is live
-    robots = "noindex, nofollow"
+    robots = "index, follow"
 } = Astro.props;
 
 const canonicalURL = new URL(canonicalPath, Astro.site || SITE.website);
