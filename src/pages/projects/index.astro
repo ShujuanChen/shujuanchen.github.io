@@ -1,0 +1,24 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import BaseItemCard from "../../components/ui/BaseItemCard.astro";
+import { getListingItem } from "../../utils/adapters";
+import { PAGES } from "../../config";
+
+if (PAGES.projects.isActive === false) {
+    return Astro.redirect("/404.html");
+}
+
+const projects = (await getCollection("projects"))
+    .sort((a, b) => (b.data.date || "").localeCompare(a.data.date || ""));
+---
+
+<BaseLayout title={PAGES.projects.title} description={PAGES.projects.subtitle}>
+    <header class="page-header">
+        <h1 class="page-title">{PAGES.projects.title}</h1>
+        <p class="page-subtitle">{PAGES.projects.subtitle}</p>
+    </header>
+    <div class="item-list">
+        {projects.map((entry) => <BaseItemCard {...getListingItem(entry, "projects")} href={`/projects/${entry.id}/`} />)}
+    </div>
+</BaseLayout>

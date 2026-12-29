@@ -1,0 +1,177 @@
+---
+import { TRIPS } from "../../data/photography";
+---
+
+<section class="photo-section" aria-labelledby="travel-photography">
+    <h2 id="travel-photography" class="section-title border-b border-border pb-2">Travel photography</h2>
+    <p class="photo-hint">One cluster per trip. The photos spread out as each cluster comes into view. Select a photo to see it larger.</p>
+    <div class="trip-list">
+        {TRIPS.map((trip) => (
+            <figure class="trip">
+                <div class="trip-stage" data-seed={trip.id} data-place={trip.place} data-when={trip.when}>
+                    {trip.photos.map((photo, i) => (
+                        <button type="button" class="leaf" data-full={photo.src} data-w={photo.w} data-h={photo.h} style={`--z:${trip.photos.length - i}`} aria-label={`View larger: ${photo.alt}`}>
+                            <img src={photo.thumb} alt={photo.alt} width={photo.tw} height={photo.th} loading="lazy" decoding="async" draggable="false" />
+                        </button>
+                    ))}
+                </div>
+                <figcaption class="trip-caption">
+                    <span class="trip-place">{trip.place}</span>
+                    <span class="trip-when">{trip.when}</span>
+                </figcaption>
+            </figure>
+        ))}
+    </div>
+    <dialog class="photo-viewer" aria-label="Photo viewer">
+        <figure class="photo-viewer-figure">
+            <img class="photo-viewer-img" src="data:," alt="" />
+            <figcaption class="photo-viewer-caption"></figcaption>
+        </figure>
+        <button type="button" class="photo-viewer-btn photo-viewer-prev" aria-label="Previous photo">‹</button>
+        <button type="button" class="photo-viewer-btn photo-viewer-next" aria-label="Next photo">›</button>
+        <button type="button" class="photo-viewer-btn photo-viewer-close" aria-label="Close">×</button>
+    </dialog>
+</section>
+
+<script>
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function seeded(text: string) {
+        let h = 2166136261;
+        for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619);
+        return () => {
+            h ^= h << 13;
+            h ^= h >>> 17;
+            h ^= h << 5;
+            return ((h >>> 0) % 100000) / 100000;
+        };
+    }
+
+    function layout(stage: HTMLElement) {
+        const leaves = Array.from(stage.querySelectorAll<HTMLElement>(".leaf"));
+        const n = leaves.length;
+        const width = stage.clientWidth;
+        if (!n || !width) return;
+        const cols = width < 560 ? 2 : n <= 4 ? n : n <= 6 ? 3 : 4;
+        const rows = Math.ceil(n / cols);
+        const cellW = width / cols;
+        const cellH = cellW * 0.8;
+        const height = rows * cellH;
+        stage.style.height = `${height}px`;
+        const rand = seeded(stage.dataset.seed || "");
+        leaves.forEach((leaf, i) => {
+            const ratio = Number(leaf.dataset.w) / Number(leaf.dataset.h);
+            const scale = 0.88 + rand() * 0.1;
+            let w = cellW * scale;
+            let h = w / ratio;
+            if (h > cellH * scale) {
+                h = cellH * scale;
+                w = h * ratio;
+            }
+            const row = Math.floor(i / cols);
+            const col = i % cols;
+            const inRow = Math.min(cols, n - row * cols);
+            const rowStart = ((cols - inRow) * cellW) / 2;
+            const sx = rowStart + col * cellW + cellW / 2 + (rand() - 0.5) * cellW * 0.12 - width / 2;
+            const sy = row * cellH + cellH / 2 + (rand() - 0.5) * cellH * 0.12 - height / 2;
+            const set = (k: string, v: string) => leaf.style.setProperty(k, v);
+            set("--lw", `${w}px`);
+            set("--lh", `${h}px`);
+            set("--sx", `${sx}px`);
+            set("--sy", `${sy}px`);
+            set("--sr", `${(rand() - 0.5) * 9}deg`);
+            set("--px", `${(rand() - 0.5) * Math.min(width, 640) * 0.08}px`);
+            set("--py", `${(rand() - 0.5) * height * 0.08}px`);
+            set("--pr", `${(rand() - 0.5) * 56}deg`);
+            set("--spread-delay", `${i * 0.07}s`);
+            set("--gather-delay", `${(n - 1 - i) * 0.035}s`);
+        });
+        stage.classList.add("is-live");
+    }
+
+    const stages = Array.from(document.querySelectorAll<HTMLElement>(".trip-stage"));
+    const timers = new WeakMap<HTMLElement, number>();
+    const spread = (stage: HTMLElement) => stage.classList.add("is-spread");
+
+    stages.forEach((stage) => {
+        layout(stage);
+        if (reduceMotion) spread(stage);
+        stage.addEventListener("pointerenter", () => spread(stage));
+        stage.addEventListener("focusin", () => spread(stage));
+    });
+
+    const widths = new WeakMap<HTMLElement, number>();
+    const resizer = new ResizeObserver((entries) => {
+        entries.forEach((entry) => {
+            const stage = entry.target as HTMLElement;
+            if (widths.get(stage) === stage.clientWidth) return;
+            widths.set(stage, stage.clientWidth);
+            layout(stage);
+        });
+    });
+    stages.forEach((stage) => resizer.observe(stage));
+
+    if (!reduceMotion && "IntersectionObserver" in window) {
+        const io = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    const stage = entry.target as HTMLElement;
+                    window.clearTimeout(timers.get(stage));
+                    if (entry.isIntersecting) {
+                        timers.set(stage, window.setTimeout(() => spread(stage), 350));
+                    } else {
+                        stage.classList.remove("is-spread");
+                    }
+                });
+            },
+            { threshold: 0.45 },
+        );
+        stages.forEach((stage) => io.observe(stage));
+    } else {
+        stages.forEach(spread);
+    }
+
+    const viewer = document.querySelector<HTMLDialogElement>(".photo-viewer");
+    const viewerImg = viewer?.querySelector<HTMLImageElement>(".photo-viewer-img");
+    const viewerCaption = viewer?.querySelector<HTMLElement>(".photo-viewer-caption");
+    let current: HTMLElement[] = [];
+    let index = 0;
+
+    function show(i: number) {
+        if (!viewer || !viewerImg || !viewerCaption || !current.length) return;
+        index = (i + current.length) % current.length;
+        const leaf = current[index];
+        const stage = leaf.closest<HTMLElement>(".trip-stage");
+        viewerImg.src = leaf.dataset.full || "";
+        viewerImg.alt = leaf.querySelector("img")?.alt || "";
+        viewerCaption.textContent = `${stage?.dataset.place} · ${stage?.dataset.when} · ${index + 1} of ${current.length}`;
+    }
+
+    stages.forEach((stage) => {
+        stage.querySelectorAll<HTMLElement>(".leaf").forEach((leaf, i) => {
+            leaf.addEventListener("click", () => {
+                if (!stage.classList.contains("is-spread")) {
+                    spread(stage);
+                    return;
+                }
+                current = Array.from(stage.querySelectorAll<HTMLElement>(".leaf"));
+                show(i);
+                viewer?.showModal();
+            });
+        });
+    });
+
+    viewer?.querySelector(".photo-viewer-prev")?.addEventListener("click", () => show(index - 1));
+    viewer?.querySelector(".photo-viewer-next")?.addEventListener("click", () => show(index + 1));
+    viewer?.querySelector(".photo-viewer-close")?.addEventListener("click", () => viewer.close());
+    viewer?.addEventListener("click", (event) => {
+        if (event.target === viewer || (event.target as HTMLElement).classList.contains("photo-viewer-figure")) viewer.close();
+    });
+    viewer?.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") show(index - 1);
+        if (event.key === "ArrowRight") show(index + 1);
+    });
+    viewer?.addEventListener("close", () => {
+        if (viewerImg) viewerImg.src = "data:,";
+    });
+</script>

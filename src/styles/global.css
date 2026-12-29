@@ -683,6 +683,203 @@ a:hover,
 
 
 /* ===========================================
+   TRAVEL PHOTOGRAPHY (Misc page)
+   =========================================== */
+
+.photo-hint {
+    font-size: 0.9rem;
+    color: var(--foreground);
+    opacity: 0.7;
+    margin: -0.25rem 0 1.5rem;
+}
+
+.trip-list {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.trip {
+    margin: 0;
+}
+
+.trip-stage {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+    gap: 0.5rem;
+}
+
+.trip-stage .leaf {
+    display: block;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: zoom-in;
+}
+
+.trip-stage .leaf img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 2px;
+    user-select: none;
+}
+
+.trip-stage.is-live {
+    display: block;
+    position: relative;
+}
+
+.trip-stage.is-live .leaf {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: var(--lw);
+    height: var(--lh);
+    margin: calc(var(--lh) / -2) 0 0 calc(var(--lw) / -2);
+    padding: 4px;
+    background: #fbfaf7;
+    border-radius: 3px;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.12), 0 8px 20px rgb(0 0 0 / 0.14);
+    z-index: var(--z);
+    cursor: pointer;
+    transform: translate(var(--px), var(--py)) rotate(var(--pr));
+    transition: transform 0.9s cubic-bezier(0.22, 1.15, 0.36, 1) var(--gather-delay, 0s), box-shadow 0.25s ease;
+}
+
+.trip-stage.is-live.is-spread .leaf {
+    cursor: zoom-in;
+    transform: translate(var(--sx), var(--sy)) rotate(var(--sr));
+    transition-delay: var(--spread-delay, 0s), 0s;
+}
+
+.trip-stage.is-live.is-spread .leaf:hover,
+.trip-stage.is-live.is-spread .leaf:focus-visible {
+    z-index: 100;
+    transform: translate(var(--sx), var(--sy)) rotate(0deg) scale(1.06);
+    transition-delay: 0s;
+    box-shadow: 0 2px 4px rgb(0 0 0 / 0.14), 0 16px 34px rgb(0 0 0 / 0.22);
+}
+
+.trip-stage .leaf:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.trip-caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: var(--foreground);
+}
+
+.trip-place {
+    font-weight: 700;
+}
+
+.trip-when {
+    opacity: 0.7;
+    white-space: nowrap;
+}
+
+.photo-viewer {
+    width: 100vw;
+    height: 100vh;
+    max-width: 100vw;
+    max-height: 100vh;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.photo-viewer::backdrop {
+    background: rgb(12 12 12 / 0.9);
+}
+
+.photo-viewer-figure {
+    margin: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 3.5rem 4.5rem 2rem;
+}
+
+.photo-viewer-img {
+    max-width: 100%;
+    max-height: calc(100vh - 8rem);
+    object-fit: contain;
+    border-radius: 2px;
+}
+
+.photo-viewer-caption {
+    color: #e8e8e8;
+    font-size: 0.9rem;
+}
+
+.photo-viewer-btn {
+    position: fixed;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 0;
+    border-radius: 999px;
+    background: rgb(255 255 255 / 0.14);
+    color: #fff;
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.photo-viewer-btn:hover,
+.photo-viewer-btn:focus-visible {
+    background: rgb(255 255 255 / 0.28);
+}
+
+.photo-viewer-prev {
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.photo-viewer-next {
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.photo-viewer-close {
+    right: 1rem;
+    top: 1rem;
+}
+
+@media (max-width: 640px) {
+    .photo-viewer-figure {
+        padding: 3.5rem 0.75rem 4.5rem;
+    }
+
+    .photo-viewer-prev,
+    .photo-viewer-next {
+        top: auto;
+        bottom: 1rem;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .trip-stage.is-live .leaf {
+        transition: none;
+    }
+}
+
+
+/* ===========================================
    PROSE (Content Typography)
    =========================================== */
 
